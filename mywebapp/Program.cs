@@ -2,7 +2,7 @@ using mywebapp;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddOpenApiDocument();
-builder.Services.AddSingleton<MyFakeDatabase>();
+builder.Services.AddSingleton<PetService>();
 builder.Services.AddControllers();
 builder.Services.AddCors();
 
